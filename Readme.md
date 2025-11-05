@@ -1,6 +1,6 @@
 # simple-tts-bot
 
-`suger-djs`と`openjtalk.js`を使ったシンプルなテキスト読み上げボットです。
+`sugar-djs`と`openjtalk.js`を使ったシンプルなテキスト読み上げボットです。
 
 ## 使い方
 
@@ -27,3 +27,4 @@ npm run start
 # ライセンス
 
 MIT License
+
